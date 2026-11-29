@@ -44,8 +44,8 @@ export default function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a href="tel:+27723003008" className="transition-colors hover:text-white hover-glitch">
-                    +27 72 300 3008
+                  <a href="tel:+27723303068" className="transition-colors hover:text-white hover-glitch">
+                    +27 72 330 3068
                   </a>
                 </li>
                 <li>Johannesburg, South Africa</li>
